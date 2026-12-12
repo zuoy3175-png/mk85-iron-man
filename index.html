@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101216">
+  <meta name="description" content="MK85 钢铁侠装甲 3D 建模作品集。">
+  <title>MK85 — Iron Man Armor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar"><a class="wordmark" href="#top">A<span>/</span>M</a><nav><a href="#model">3D 模型</a><a href="#gallery">作品细节</a><a href="#about">项目说明</a></nav><span class="edition">PERSONAL PROJECT · 2026</span></header>
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy"><p class="eyebrow"><i></i> DIGITAL SCULPTURE / MARK LXXXV</p><h1>IRON<br><em>MAN.</em></h1><p class="lead">从头盔的轮廓，到每一片装甲的拼接。<br>一个关于设计、结构与光的个人建模项目。</p><a class="round-link" href="#model">探索模型 <span>↓</span></a></div>
+      <div class="hero-art"><div class="hero-glow"></div><img src="assets/HeroShot.png" alt="MK85 钢铁侠装甲渲染主视觉"><span class="hero-index">MK85<br>FINAL FORM</span><span class="hero-vertical">STARK INDUSTRIES / PROTOTYPE 85</span></div>
+      <div class="hero-foot"><span>01 — 07 / FINAL PRESENTATION</span><span>SCROLL TO EXPLORE&nbsp; ↓</span></div>
+    </section>
+
+    <section class="viewer-section" id="model">
+      <div class="section-head"><div><p class="eyebrow">INTERACTIVE MODEL</p><h2>转动视角，<span>看清每一面。</span></h2></div><p class="section-note">拖动旋转 · 滚轮缩放<br>模型首次载入需要一些时间</p></div>
+      <div class="viewer-shell"><model-viewer src="assets/mk85.glb" alt="可交互查看的 MK85 钢铁侠装甲 3D 模型" camera-controls touch-action="pan-y" shadow-intensity="1" exposure="1" environment-image="neutral" interaction-prompt="auto" loading="eager" reveal="auto" poster="assets/ThreeQuarter.png" camera-orbit="25deg 73deg 5.6m" min-camera-orbit="auto 15deg auto" max-camera-orbit="auto 165deg auto">
+          <div slot="poster" class="model-poster"><img src="assets/ThreeQuarter.png" alt=""><span>载入交互模型…</span></div>
+        </model-viewer><div class="viewer-controls"><span>DRAG TO ROTATE</span><span>SCROLL TO ZOOM</span><span>MK85 / 3D</span></div><div class="model-credit">3D MODEL · BLENDER → GLB</div></div>
+      <div class="view-labels"><span>01 / FRONT</span><span>02 / PROFILE</span><span>03 / REAR</span><span>04 / DETAIL</span></div>
+    </section>
+
+    <section class="gallery-section" id="gallery">
+      <div class="section-head"><div><p class="eyebrow">FORM &amp; FINISH</p><h2>装甲之下，<span>细节成形。</span></h2></div><p class="section-note">MK85 · 7 个最终视角<br>Blender 实际渲染</p></div>
+      <div class="gallery-grid">
+        <figure class="gallery-card card-tall"><img src="assets/Front.png" alt="MK85 正面"><figcaption><span>01 / FRONT</span><span>整体比例</span></figcaption></figure>
+        <figure class="gallery-card"><img src="assets/HeadClose.png" alt="MK85 头盔细节"><figcaption><span>02 / HELMET</span><span>头盔结构</span></figcaption></figure>
+        <figure class="gallery-card"><img src="assets/ChestClose.png" alt="MK85 胸甲与反应堆细节"><figcaption><span>03 / ARC REACTOR</span><span>胸甲与核心</span></figcaption></figure>
+        <figure class="gallery-card"><img src="assets/ThreeQuarter.png" alt="MK85 四分之三角度"><figcaption><span>04 / THREE QUARTER</span><span>主视觉</span></figcaption></figure>
+        <figure class="gallery-card"><img src="assets/Side.png" alt="MK85 侧面"><figcaption><span>05 / SIDE</span><span>侧面装甲</span></figcaption></figure>
+        <figure class="gallery-card"><img src="assets/Back.png" alt="MK85 背面"><figcaption><span>06 / REAR</span><span>背部结构</span></figcaption></figure>
+      </div>
+    </section>
+
+    <section class="about-section" id="about"><div class="about-title"><p class="eyebrow">THE PROJECT</p><h2>造型与结构，<br><em>逐层建立。</em></h2></div><div class="about-copy"><p>MK85 是一项独立的 Blender 建模与材质呈现练习。作品以分件装甲构成，围绕头盔、胸甲、四肢和整体比例逐步推进，最后通过中性棚拍光照呈现金属表面与装甲层次。</p><p>本页中的七张视图由 Blender 实际渲染。交互模型是从最终展示工程导出的网页预览版本。</p><div class="specs"><div><span>软件</span><b>BLENDER</b></div><div><span>模型</span><b>MARK 85 · MK85</b></div><div><span>输出</span><b>BLEND / GLB / PNG</b></div><div><span>类型</span><b>个人 3D 建模项目</b></div></div><p class="rights-note">钢铁侠与相关角色、名称及标识属于其各自权利人。本项目为个人非官方作品集展示，不代表相关权利人背书。</p></div></section>
+  </main>
+  <footer><a class="wordmark" href="#top">A<span>/</span>M</a><span>MADE WITH BLENDER · PERSONAL PROJECT</span><a href="#top">回到顶部 ↑</a></footer>
+  <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+</body>
+</html>
